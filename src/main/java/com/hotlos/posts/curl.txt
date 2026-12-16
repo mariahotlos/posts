@@ -1,0 +1,11 @@
+curl -X POST http://localhost:8080/api/posts \
+  -H "Content-Type: application/json" \
+  -d '{"title": "My Blog Post","content": "My blog post","status": "NEW","type": "ARTICLE"}'
+
+
+  curl -X PUT http://localhost:8080/api/posts/1 \
+    -H "Content-Type: application/json" \
+    -d '{"title": "My Blog Post","content": "My blog post","status": "IN_PROGRESS","type": "ARTICLE"}'
+
+
+   curl -X DELETE http://localhost:8080/api/posts/6

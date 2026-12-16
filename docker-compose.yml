@@ -1,0 +1,13 @@
+version: 'v3.8'
+
+services:
+  db:
+    image: postgres
+    container_name: db_posts
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=password
+      - POSTGRES_DB=posts
+    ports:
+      - '5432:5432'
+
