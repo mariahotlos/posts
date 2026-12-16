@@ -53,6 +53,6 @@ public class PostController {
         if(!postService.existsById(id)) {
             throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Post not found");
         }
-        postService.delete(id));
+        postService.delete(id);
     }
 }
